@@ -1,0 +1,161 @@
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #eef2f5;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #334155;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Layout kiri-kanan */
+  gap: 20px;
+  height: 100vh;
+  margin-bottom: 30px;
+}
+
+.left, .right {
+  padding: 20px;
+}
+
+.left {
+  background-color: #e5e5e5;
+}
+
+.right {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Responsif: Sembunyikan kiri di layar kecil dan ubah layout menjadi tumpuk */
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+/* Area Canvas */
+.canvas-area {
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  align-self: center;
+}
+
+canvas {
+  display: block;
+}
+
+/* Tombol Kontrol */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #0f766e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: #0d5e5a;
+}
+
+/* Slider Shear */
+.shear-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Output Log */
+.output-area {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Navigasi */
+a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+h2, h3 {
+  color: #000000;
+  text-align: center;
+}
+
+/* Dashboard Card */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+a.card {
+  display: block;
+  background-color: #ffffff;
+  margin-bottom: 1%;
+  border-radius: 17px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}

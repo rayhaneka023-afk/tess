@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulasi Objek 3D Interaktif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+    <div class="left">
+      <div class="Dashboard">
+        <!-- Navigasi pertemuan (dipotong untuk ringkasan) -->
+         <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+     <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+      </div>
+    </div>
+
+     <div class="right">
+  <header>
+    <h1>Simulasi Objek 3D: Kubus</h1>
+    <p>Rotasi • Translasi • Skalasi • Perspektif</p>
+  </header>
+
+  <main>
+    <section class="input-area">
+      <h2>Transformasi 3D</h2>
+      <div class="controls">
+        <label>Rotasi X (°): <input type="number" id="rotX" value="30"></label>
+        <label>Rotasi Y (°): <input type="number" id="rotY" value="30"></label>
+        <label>Rotasi Z (°): <input type="number" id="rotZ" value="0"></label>
+
+        <label>Translasi X: <input type="number" id="transX" value="0"></label>
+        <label>Translasi Y: <input type="number" id="transY" value="0"></label>
+        <label>Translasi Z: <input type="number" id="transZ" value="0"></label>
+
+        <label>Skala: <input type="number" id="scale3d" value="1" step="0.1" min="0.1"></label>
+      </div>
+      <button onclick="render3D()">Terapkan Transformasi</button>
+      <p id="hoverInfo"><strong>Info:</strong> Arahkan kursor ke titik.</p>
+    </section>
+
+    <section class="canvas-area">
+      <canvas id="canvas3d" width="600" height="400"></canvas>
+    </section>
+
+    <section class="deskripsi">
+      <h2>Penjelasan Transformasi 3D</h2>
+      <p>Transformasi dalam grafika 3D meliputi:</p>
+      <ul>
+        <li><strong>Rotasi</strong> sumbu X, Y, Z</li>
+        <li><strong>Translasi</strong> perpindahan objek</li>
+        <li><strong>Skalasi</strong> pembesaran objek</li>
+        <li><strong>Proyeksi perspektif</strong> agar objek tampak realistis</li>
+      </ul>
+
+      <h3>Rumus Rotasi:</h3>
+      <pre>
+Rotasi X:
+y' = y * cos(θx) - z * sin(θx)
+z' = y * sin(θx) + z * cos(θx)
+
+Rotasi Y:
+x' = x * cos(θy) + z * sin(θy)
+z' = -x * sin(θy) + z * cos(θy)
+
+Rotasi Z:
+x' = x * cos(θz) - y * sin(θz)
+y' = x * sin(θz) + y * cos(θz)
+      </pre>
+    </section>
+  </main>
+     </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

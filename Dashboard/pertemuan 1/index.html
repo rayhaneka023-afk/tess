@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Piksel dengan Resolusi yang Dapat Diubah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+    <div class="left">
+<div class="Dashboard">
+   <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+     <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+        </div>
+    </div>
+    <!--gambar--> 
+  <div class="right">
+  <div class="controls">
+ <h2>Simulasi Piksel Digital</h2>
+
+    <div class="input-group">
+        <label>Lebar (px): <input type="number" id="width" value="16"></label>
+        <label>Tinggi (px): <input type="number" id="height" value="16"></label>
+        <button onclick="gambarPiksel()">Gambar</button>
+    </div>
+
+    <canvas id="pixelCanvas" width="256" height="256"></canvas>
+
+    <div class="output" id="outputInfo"></div>
+
+    <div class="penjelasan">
+        <h3>Penjelasan Piksel</h3>
+        <p><strong>Pixel</strong> adalah unit terkecil dari gambar digital. Misalnya, resolusi 1280x768 berarti ada 983.040 piksel.</p>
+        <p>Piksel direpresentasikan sebagai titik-titik warna dalam grid 2D. Semakin banyak piksel per inci, maka gambar semakin tajam.</p>
+        <p>Pada sistem warna 24-bit, setiap piksel terdiri dari 3 komponen warna RGB dan dapat menampilkan hingga 16.777.216 warna berbeda.</p>
+        <p><strong>Contoh Perhitungan:</strong><br>
+        Jika kita punya gambar 1920x1080 piksel, maka total piksel = 1920 × 1080 = <strong>2.073.600</strong> piksel.<br>
+        Jika tiap piksel memakai 3 byte (24-bit RGB), maka ukuran file ≈ 2.073.600 × 3 = <strong>6.220.800 byte</strong> ≈ 6 MB (tanpa kompresi).</p>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

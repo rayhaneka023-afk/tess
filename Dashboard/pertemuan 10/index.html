@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Viewing & Clipping Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="left">
+      <div class="Dashboard">
+        <!-- Navigasi pertemuan (dipotong untuk ringkasan) -->
+    <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+     <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+      </div>
+    </div>
+
+     <div class="right">
+    <header>
+        <h1>Simulasi Viewing dan Clipping</h1>
+        <p>Dengan Algoritma Cohen-Sutherland</p>
+    </header>
+
+    <main class="container">
+        <section class="input-panel">
+            <h2>Input Koordinat Garis</h2>
+            <div class="input-group">
+                <label for="x1">X1</label>
+                <input type="number" id="x1" value="20">
+            </div>
+            <div class="input-group">
+                <label for="y1">Y1</label>
+                <input type="number" id="y1" value="20">
+            </div>
+            <div class="input-group">
+                <label for="x2">X2</label>
+                <input type="number" id="x2" value="180">
+            </div>
+            <div class="input-group">
+                <label for="y2">Y2</label>
+                <input type="number" id="y2" value="180">
+            </div>
+            <button onclick="draw()">Gambar & Clip</button>
+        </section>
+
+        <section class="canvas-panel">
+            <canvas id="viewport" width="400" height="400"></canvas>
+        </section>
+    </main>
+
+    <section id="output"></section>
+    <section id="dynamic-formula"></section>
+     </div>
+    <script src="script.js"></script>
+</body>
+</html>

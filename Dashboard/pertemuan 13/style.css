@@ -1,0 +1,142 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f6fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Layout kiri-kanan */
+  gap: 20px;
+  height: 100vh;
+  margin-bottom: 30px;
+}
+
+.left, .right {
+  padding: 20px;
+}
+
+.left {
+  background-color: #e5e5e5;
+}
+
+.right {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Responsif: Sembunyikan kiri di layar kecil dan ubah layout menjadi tumpuk */
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+header {
+  background-color: #11468f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+h2, h3 {
+  color: #11468f;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #11468f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-right: 5px;
+}
+
+button:hover {
+  background-color: #092c57;
+}
+
+canvas {
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 100%;
+}
+a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+h2, h3 {
+  color: #000000;
+  text-align: center;
+}
+
+/* Dashboard Card */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+a.card {
+  display: block;
+  background-color: #ffffff;
+  margin-bottom: 1%;
+  border-radius: 17px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}

@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  color: white;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Layout kiri-kanan */
+  gap: 20px;
+  height: 100vh;
+  margin-bottom: 30px;
+}
+
+.left, .right {
+  padding: 20px;
+}
+
+.left {
+  background-color: #e5e5e5;
+}
+
+.right {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Responsif: Sembunyikan kiri di layar kecil dan ubah layout menjadi tumpuk */
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+canvas {
+  border: 2px solid white;
+  background-color: rgb(255, 255, 255);
+  margin-top: 20px;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: #1745cd;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+button:hover {
+  background-color: #ffffff;
+}
+a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #f5f5f5;
+}
+
+h2, h3 {
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Dashboard Card */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+a.card {
+  display: block;
+  background-color: #ffffff;
+  margin-bottom: 1%;
+  border-radius: 17px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
+.rumus-section {
+  background-color: #f3f3f3;
+  color: #000;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.rumus-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+

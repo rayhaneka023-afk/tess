@@ -1,0 +1,209 @@
+/* Layout & Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+header {
+    background-color: #0077b6;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+    font-style: italic;
+}
+
+/* Main Content */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Layout kiri-kanan */
+  gap: 20px;
+  height: 100vh;
+  margin-bottom: 30px;
+}
+
+.left, .right {
+  padding: 20px;
+}
+
+.left {
+  background-color: #e5e5e5;
+}
+
+.right {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Responsif: Sembunyikan kiri di layar kecil dan ubah layout menjadi tumpuk */
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+
+/* Input Panel */
+.input-panel {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 250px;
+}
+
+.input-panel h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #0077b6;
+}
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #005f86;
+}
+
+/* Canvas Panel */
+.canvas-panel {
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Output */
+#output, #dynamic-formula {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #e8fef8;
+    border: 1px solid #bdece2;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#output h2, #dynamic-formula h2 {
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+#output ul, #dynamic-formula ol {
+    padding-left: 20px;
+}
+
+#output li, #dynamic-formula li {
+    margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #dff0f5;
+    font-size: 14px;
+    margin-top: 40px;
+}
+/* Navigasi */
+a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+h2, h3 {
+  color: #000000;
+  text-align: center;
+}
+
+/* Dashboard Card */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+a.card {
+  display: block;
+  background-color: #ffffff;
+  margin-bottom: 1%;
+  border-radius: 17px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
+

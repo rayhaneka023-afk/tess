@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Animasi Grafika Komputer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="Dashboard">
+        <!-- Navigasi pertemuan (dipotong untuk ringkasan) -->
+     <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+    <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+      </div>
+    </div>
+
+     <div class="right">
+  <canvas id="canvas" width="700" height="400"></canvas>
+
+  <div class="controls">
+    <button onclick="togglePause()">⏯️ Play / Pause</button>
+    <button onclick="resetPosition()">🔄 Reset Posisi</button>
+    <button onclick="changeTextColor()">🎨 Ganti Warna Teks</button>
+    
+    <label>🎚️ Kecepatan:
+      <input type="range" id="speedSlider" min="1" max="20" value="10" />
+    </label>
+    
+    <label>🔍 Skala:
+      <input type="range" id="scaleSlider" min="50" max="200" value="100" />
+    </label>
+    
+    <label>⤵️ Rotasi:
+      <input type="range" id="rotateSlider" min="0" max="360" value="0" />
+    </label>
+  </div>
+   <div class="rumus-section">
+        <h3>Rumus Transformasi Geometri</h3>
+        
+        <p><strong>1. Translasi:</strong></p>
+        <p> <code>X' = X + Tx</code><br> <code>Y' = Y + Ty</code></p>
+        <p><strong>Contoh:</strong><br>
+          Jika titik awal (X,Y) = (2,3) dan translasi (Tx,Ty) = (5,1), maka:<br>
+          <code>X' = 2 + 5 = 7</code><br>
+          <code>Y' = 3 + 1 = 4</code><br>
+          Titik baru = (7,4)
+        </p>
+
+        <p><strong>2. Rotasi:</strong></p>
+        <p> <code>X' = X·cos(θ) - Y·sin(θ)</code><br> <code>Y' = X·sin(θ) + Y·cos(θ)</code></p>
+        <p><strong>Contoh:</strong><br>
+          Jika (X,Y) = (1,0) dan θ = 90°, maka:<br>
+          <code>X' = 1·cos(90°) - 0·sin(90°) = 0</code><br>
+          <code>Y' = 1·sin(90°) + 0·cos(90°) = 1</code><br>
+          Titik baru = (0,1)
+        </p>
+
+        <p><strong>3. Skala:</strong></p>
+        <p> <code>X' = X · Sx</code><br> <code>Y' = Y · Sy</code></p>
+        <p><strong>Contoh:</strong><br>
+          Jika (X,Y) = (2,3) dan skala (Sx,Sy) = (2,2), maka:<br>
+          <code>X' = 2·2 = 4</code><br>
+          <code>Y' = 3·2 = 6</code><br>
+          Titik baru = (4,6)
+        </p>
+     </div>
+     
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Algoritma Lingkaran dan Elips Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="left">
+<div class="Dashboard">
+  <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+    <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+        </div>
+    </div>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+    <h2>Algoritma Lingkaran dan Elips Interaktif</h2>
+  <div class="right">
+    <div>
+        <button class="tab-button active" onclick="showTab('circle')">Lingkaran</button>
+        <button class="tab-button" onclick="showTab('ellipse')">Elips</button>
+    </div>
+
+    <div id="circle" class="tab-content active">
+        <h3>Algoritma Lingkaran (Midpoint)</h3>
+        <div class="input-group">
+            <label>Titik Pusat (xp, yp): <input type="number" id="cxp" value="4"><input type="number" id="cyp" value="6"></label><br>
+            <label>Jari-jari (r): <input type="number" id="cr" value="8"></label>
+            <button onclick="hitungLingkaran()">Hitung & Gambar Lingkaran</button>
+        </div>
+        <canvas id="circleCanvas" width="400" height="400"></canvas>
+        <div class="output">
+            <strong>Titik-titik Kurva Lingkaran (Hanya Kuadran Pertama):</strong>
+            <table id="tabelLingkaranHasil">
+                <thead>
+                    <tr><th>X</th><th>Y</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div class="penjelasan-bawah">
+            <strong>Contoh Perhitungan Lingkaran (Midpoint Algorithm):</strong><br><br>
+            Algoritma Midpoint untuk Lingkaran:
+            <ol>
+                <li>Tentukan jari-jari (r) dan titik pusat ($x_p, y_p$). Titik awal $(x_0, y_0) = (0, r)$.</li>
+                <li>Hitung nilai acuan dasar $p_0 = 1 - r$ (untuk integer r).</li>
+                <li>Untuk setiap posisi $x_k$ (mulai dari $k=0$):
+                    <ul>
+                        <li>Jika $p_k < 0$, titik berikutnya adalah $(x_k+1, y_k)$ dan $p_{k+1} = p_k + 2x_k + 1 + 1$.</li>
+                        <li>Jika tidak, titik berikutnya adalah $(x_k+1, y_k-1)$ dan $p_{k+1} = p_k + 2x_k + 1 + 1 - 2y_k + 1$.</li>
+                    </ul>
+                </li>
+                <li>Atur titik simetri di 7 oktan lainnya.</li>
+                <li>Ubah posisi setiap piksel $(x, y)$ berdasarkan titik pusat $(x_p, y_p)$ dengan $x = x + x_p$, $y = y + y_p$.</li>
+                <li>Ulangi langkah 3 dan 5 sampai $x \ge y$.</li>
+            </ol>
+            <p>Contoh: Jari-jari (r) = 8, Titik Pusat (4,6)</p>
+            <p>Pengulangan pertama (K=0): $X_0=0, Y_0=8, P_0=1-8=-7$.
+                Karena $P_0 < 0$, maka $X_1 = X_0+1 = 1$, $Y_1 = Y_0 = 8$. Titik berikutnya: (1,8).
+                $P_1 = P_0 + 2(1) + 1 = -7 + 2 + 1 = -4$.
+                Titik simetris (sebelum translasi): (1,8), (-1,8), (1,-8), (-1,-8), (8,1), (-8,1), (8,-1), (-8,-1).
+                Setelah translasi ke (4,6): (5, 14), (3, 14), (5, -2), (3, 2), (12, 7), (-4, 7), (12, 5), (-4, 5).</p>
+        </div>
+    </div>
+
+    <div id="ellipse" class="tab-content">
+        <h3>Algoritma Elips (Midpoint)</h3>
+        <div class="input-group">
+            <label>Titik Pusat (xc, yc): <input type="number" id="exc" value="200"><input type="number" id="eyc" value="200"></label><br>
+            <label>Jari-jari Mayor (rx): <input type="number" id="erx" value="150"></label><br>
+            <label>Jari-jari Minor (ry): <input type="number" id="ery" value="75"></label>
+            <button onclick="hitungElips()">Hitung & Gambar Elips</button>
+        </div>
+        <canvas id="ellipseCanvas" width="400" height="400"></canvas>
+        <div class="output">
+            <strong>Titik-titik Kurva Elips (Hanya Kuadran Pertama):</strong>
+            <table id="tabelElipsHasil">
+                <thead>
+                    <tr><th>X</th><th>Y</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div class="penjelasan-bawah">
+            <strong>Contoh Perhitungan Elips (Midpoint Algorithm):</strong><br><br>
+            Algoritma Midpoint untuk Elips:
+            <ol>
+                <li>Tentukan $r_x, r_y$ dan titik pusat elips $(x_c, y_c)$. Titik awal $(x_0, y_0) = (0, r_y)$.</li>
+                <li>Hitung nilai acuan dasar: $P_{10} = r_y^2 - r_x^2 r_y + \frac{1}{4} r_x^2$.</li>
+                <li>Untuk setiap posisi $x_k$ (mulai dari $k=0$):
+                    <ul>
+                        <li>Jika $p_{1k} < 0$, titik berikutnya adalah $(x_k+1, y_k)$.</li>
+                        <li>Jika tidak, titik berikutnya adalah $(x_k+1, y_k-1)$.</li>
+                    </ul>
+                </li>
+                <li>Tentukan angka-angka dari acuan dasar di bagian selanjutnya dengan memakai titik akhir $(x_0,y_0)$ dan sudah dilakukan perhitungan di bagian sebelumnya.</li>
+                <li>Seluruh posisi $y_k$ di bagian kedua kita mulai menggunakan $k=0$:
+                    <ul>
+                        <li>Jika $p_{2k} > 0$, artinya koordinat berikutnya adalah $(x_k, y_k-1)$.</li>
+                        <li>Jika bukan, artinya titik berikutnya adalah $(x_k+1, y_k-1)$.</li>
+                    </ul>
+                </li>
+                <li>Carilah letak titik simetris di tiga bagian kuadran yang lain.</li>
+                <li>Ubah tiap-tiap posisi $(x,y)$ di garis yang melingkar pada bentuk elips menggunakan titik pusat $(x_c,y_c)$ kemudian carilah nilai koordinat $X = x + x_c, Y = y + y_c$.</li>
+                <li>Terus ulangi instruksi kesatu seperti di atas sampai didapatkan nilai $2r_y^2x \ge 2r_x^2y$.</li>
+            </ol>
+        </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</div>
+</body>
+</html>

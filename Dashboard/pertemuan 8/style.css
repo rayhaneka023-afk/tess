@@ -1,0 +1,320 @@
+/* Basic reset for body and setting font-family */
+body {
+    font-family: 'Inter', sans-serif; /* Using Inter font for consistent typography */
+    background-color: #f0f4f8; /* Light blue-gray background color */
+    color: #334155; /* Default text color */
+    margin: 0;
+    padding: 1rem; /* Padding around the body for spacing */
+    
+    align-items: center; /* Vertically center content */
+    justify-content: center; /* Horizontally center content */
+    min-height: 100vh; /* Ensure body takes full viewport height */
+    box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+/* Container for the entire application, acting as a main layout wrapper */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Layout kiri-kanan */
+  gap: 20px;
+  height: 100vh;
+  margin-bottom: 30px;
+}
+
+.left, .right {
+  padding: 20px;
+}
+
+.left {
+  background-color: #e5e5e5;
+}
+
+.right {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Responsif: Sembunyikan kiri di layar kecil dan ubah layout menjadi tumpuk */
+@media (max-width: 768px) {
+  .container {
+    display: block;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+
+
+/* Heading styles */
+h1 {
+    font-size: 1.875rem; /* Larger font size for main title */
+    font-weight: 700; /* Bold font weight */
+    margin-bottom: 1.5rem; /* Spacing below the title */
+    text-align: center; /* Center align title */
+    color: #1a202c; /* Darker gray for headings */
+}
+
+/* Paragraph text styling */
+p {
+    color: #4a5568; /* Gray text color */
+    margin-bottom: 1rem; /* Spacing below paragraphs */
+    text-align: left; /* Center align paragraphs */
+}
+
+/* General styling for setting sections (e.g., Original Triangle, Translation, Rotation) */
+.settings-section {
+    margin-bottom: 1.5rem; /* Spacing between sections */
+    padding: 1rem; /* Internal padding for each section */
+    border-radius: 0.5rem; /* Rounded corners for sections */
+}
+
+/* Specific background colors for different settings sections */
+.original-triangle-settings {
+    background-color: #eff6ff; /* Light blue background */
+}
+
+.translation-settings {
+    background-color: #ecfdf5; /* Light green background */
+}
+
+.rotation-settings {
+    background-color: #f3e8ff; /* Light purple background */
+}
+
+/* Sub-heading styles within settings sections */
+.settings-section h2 {
+    font-size: 1.25rem; /* Medium font size */
+    font-weight: 600; /* Semi-bold font weight */
+    margin-bottom: 0.75rem; /* Spacing below sub-headings */
+}
+
+/* Specific text colors for sub-headings based on their section */
+.original-triangle-settings h2 {
+    color: #1d4ed8; /* Blue text */
+}
+
+.translation-settings h2 {
+    color: #047857; /* Green text */
+}
+
+.rotation-settings h2 {
+    color: #7e22ce; /* Purple text */
+}
+
+label {
+    display: block; /* Make labels block-level for better layout */
+    font-size: 0.875rem; /* Smaller font size for labels */
+    font-weight: 500; /* Medium font weight */
+    color: #4a5568; /* Gray text for labels */
+    margin-bottom: 0.25rem; /* Small spacing below labels */
+}
+
+/* Styling for number and text input fields */
+input[type="number"],
+input[type="text"] {
+    border: 1px solid #cbd5e1; /* Light gray border */
+    padding: 0.5rem 0.75rem; /* Padding inside inputs */
+    border-radius: 0.5rem; /* Rounded corners */
+    outline: none; /* Remove default focus outline */
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Smooth transition for focus effects */
+    width: 100%; /* Full width for inputs */
+    box-sizing: border-box; /* Include padding in element's total width */
+}
+
+/* Focus styles for input fields */
+input[type="number"]:focus,
+input[type="text"]:focus {
+    border-color: #3b82f6; /* Blue border on focus */
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25); /* Blue shadow (focus ring) */
+}
+
+/* General button styling */
+button {
+    background-color: #3b82f6; /* Default blue background */
+    color: white; /* White text color */
+    padding: 0.75rem 1.5rem; /* Padding inside buttons */
+    border-radius: 0.75rem; /* More rounded corners */
+    font-weight: 600; /* Semi-bold text */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out, box-shadow 0.2s ease-in-out; /* Smooth transitions for hover/active */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    border: none; /* Remove default button border */
+    width: 100%; /* Full width for buttons */
+    box-sizing: border-box;
+}
+
+/* Hover effect for buttons */
+button:hover {
+    background-color: #2563eb; /* Darker blue on hover */
+    transform: translateY(-1px); /* Slight lift effect */
+}
+
+/* Active (clicked) effect for buttons */
+button:active {
+    transform: translateY(0); /* Return to original position */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Smaller shadow to simulate press */
+}
+
+/* Specific margin top for buttons */
+.button-mt-4 {
+    margin-top: 1rem;
+}
+
+/* Specific color styles for different functional buttons */
+.button-green {
+    background-color: #22c55e;
+}
+.button-green:hover {
+    background-color: #16a34a;
+}
+
+.button-purple {
+    background-color: #a855f7;
+}
+.button-purple:hover {
+    background-color: #9333ea;
+}
+
+.button-red {
+    background-color: #ef4444;
+}
+.button-red:hover {
+    background-color: #dc2626;
+}
+
+/* Margin top auto for pushing elements to the bottom */
+.button-mt-auto {
+    margin-top: auto;
+}
+
+/* Styling for the canvas section */
+.canvas-section {
+    flex: 1; /* Allows canvas section to take up remaining space */
+    display: flex;
+    align-items: center; /* Vertically center canvas */
+    justify-content: center; /* Horizontally center canvas */
+    position: relative; /* Needed for positioning message box */
+    box-sizing: border-box;
+}
+
+
+
+
+/* Canvas element styling */
+canvas {
+    border: 2px solid #64748b; /* Slate border */
+    background-color: #ffffff; /* White background for drawing area */
+    display: block; /* Ensures block behavior */
+    margin: 1rem auto; /* Center canvas horizontally with some vertical margin */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Shadow for canvas */
+    border-radius: 0.75rem; /* Rounded corners for canvas */
+    max-width: 100%; /* Ensures canvas is responsive and fits its container */
+    height: auto; /* Maintains aspect ratio when resizing */
+}
+
+/* Styling for the message box overlay */
+.message-box {
+    position: absolute; /* Positioned relative to its parent (.canvas-section) */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0; /* Makes it cover the entire canvas area */
+    display: flex;
+    align-items: center; /* Center text vertically */
+    justify-content: center; /* Center text horizontally */
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    color: white; /* White text color */
+    font-size: 1.125rem; /* Font size for messages */
+    font-weight: 700; /* Bold text */
+    border-radius: 0.5rem; /* Rounded corners matching sections */
+    padding: 1rem; /* Padding for text */
+    text-align: center; /* Center align message text */
+    box-sizing: border-box;
+    opacity: 0; /* Start hidden (transparent) */
+    pointer-events: none; /* Allows clicks to pass through when hidden */
+    transition: opacity 0.3s ease-in-out; /* Smooth fade-in/out effect */
+}
+
+/* Class to make the message box visible */
+.message-box.visible {
+    opacity: 1; /* Fully visible */
+    pointer-events: auto; /* Enable interaction when visible */
+}
+a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+h2, h3 {
+  color: #000000;
+  text-align: center;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+a.card {
+  display: block;
+  background-color: #ffffff;
+  margin-bottom: 1%;
+  border-radius: 17px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
+.explanation-section {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #fefce8;
+  border-left: 6px solid #facc15;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #1a202c;
+}
+
+.explanation-section h2, 
+.explanation-section h3 {
+  margin-top: 10px;
+  color: #78350f;
+}
+
+.explanation-section pre {
+  background-color: #fef2c0;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: monospace;
+}

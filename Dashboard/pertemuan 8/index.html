@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Transformasi Geometri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+  <div class="container">
+    <div class="left">
+      <div class="Dashboard">
+        <!-- Navigasi pertemuan (dipotong untuk ringkasan) -->
+       <!--pertemuan 1-->
+     <!--pertemuan 1-->
+    <a href="../pertemuan 1/index.html" class="card">
+      <h2>Pertemuan 1</h2>
+        <p>PIXEL</p>
+    </a>
+ <!--pertemuan 2-->
+    <a href="../pertemuan 2/index.html" class="card">
+      <h2>Pertemuan 2</h2>
+        <p>TITIK DAN PALET WARNA</p>
+    </a>
+     <!--pertemuan 3-->
+    <a href="../pertemuan 3/index.html" class="card">
+      <h2>Pertemuan 3</h2>
+        <p> ALGORITMA GARIS DAN POLIGON</p>
+    </a>
+     <!--pertemuan 4-->
+    <a href="../pertemuan 4/index.html" class="card">
+      <h2>Pertemuan 4</h2>
+        <p> ALGORITMA LINGKARAN DANE LIPS</p>
+    </a>
+     <!--pertemuan 5-->
+    <a href="../pertemuan 5/index.html" class="card">
+      <h2>Pertemuan 5</h2>
+        <p>ALGORITMA PEMBUATAN KURVA</p>
+    </a>
+     <!--pertemuan 6-->
+    <a href="../pertemuan 6/index.html" class="card">
+      <h2>Pertemuan 6</h2>
+        <p>ALGORITMA PEWARNAAN BIDANG</p>
+    </a>
+     <!--pertemuan 7-->
+    <a href="../pertemuan 7/index.html" class="card">
+      <h2>Pertemuan 7</h2>
+        <p> PROYEKSI GEOMETRI BIDANG</p>
+    </a>
+     <!--pertemuan 8-->
+    <a href="../pertemuan 8/index.html" class="card">
+      <h2>Pertemuan 8</h2>
+        <p> TRANSFORMASI,TRANSLASI DAN ROTASI</p>
+    </a>
+     <!--pertemuan 9-->
+    <a href="../pertemuan 9/index.html" class="card">
+      <h2>Pertemuan 9</h2>
+        <p>DILATASI</p>
+    </a>
+     <!--pertemuan 10-->
+    <a href="../pertemuan 10/index.html" class="card">
+      <h2>Pertemuan 10</h2>
+        <p> VIEWING DAN CLIPPING</p>
+    </a>
+     <!--pertemuan 11-->
+    <a href="../pertemuan 11/index.html" class="card">
+      <h2>Pertemuan 11</h2>
+        <p>ANTIALIASING</p>
+    </a>
+     <!--pertemuan 12-->
+    <a href="../pertemuan 12/index.html" class="card">
+      <h2>Pertemuan 12</h2>
+        <p>GRAFIKA 3 DIMENSI</p>
+    </a>
+     <!--pertemuan 13-->
+    <a href="../pertemuan 13/index.html" class="card">
+      <h2>Pertemuan 13</h2>
+        <p> PEMROGRAMAN KOMPUTER GRAFIK MENGUNAKAN API</p>
+    </a>
+     <!--pertemuan 14-->
+    <a href="../pertemuan 14/index.html" class="card">
+      <h2>Pertemuan 14</h2>
+        <p> APLIKASI GRAFIKA KOMPUTER</p>
+    </a>
+     <a href="../Tugas akhir/" class="card">
+      <h2>Tugas Akhir</h2>
+        <p> Diagram Penjualan</p>
+    </a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="control-panel">
+        <h1>Simulasi Transformasi Geometri</h1>
+        <p>Interaktif belajar Translasi dan Rotasi objek 2D pada kanvas.</p>
+
+        <div class="settings-section original-triangle-settings">
+          <h2>Pengaturan Segitiga Awal</h2>
+          <div class="grid-layout">
+            <div>
+              <label for="pointA">Titik A (x,y):</label>
+              <input type="text" id="pointA" value="10,10">
+            </div>
+            <div>
+              <label for="pointB">Titik B (x,y):</label>
+              <input type="text" id="pointB" value="30,10">
+            </div>
+            <div>
+              <label for="pointC">Titik C (x,y):</label>
+              <input type="text" id="pointC" value="10,30">
+            </div>
+          </div>
+          <button id="drawOriginalBtn" class="button-mt-4">Gambar Segitiga Awal</button>
+        </div>
+
+        <div class="settings-section translation-settings">
+          <h2>Translasi (Pergeseran)</h2>
+          <div class="grid-layout mb-3">
+            <div>
+              <label for="translateX">Jarak X (tx):</label>
+              <input type="number" id="translateX" value="10">
+            </div>
+            <div>
+              <label for="translateY">Jarak Y (ty):</label>
+              <input type="number" id="translateY" value="20">
+            </div>
+          </div>
+          <button id="translateBtn" class="button-green">Lakukan Translasi</button>
+        </div>
+
+        <div class="settings-section rotation-settings">
+          <h2>Rotasi (Perputaran)</h2>
+          <div class="grid-layout mb-3">
+            <div>
+              <label for="rotationAngle">Sudut Rotasi (°):</label>
+              <input type="number" id="rotationAngle" value="90">
+            </div>
+            <div>
+              <label for="pivotX">Pusat Rotasi X (xp):</label>
+              <input type="number" id="pivotX" value="0">
+            </div>
+            <div>
+              <label for="pivotY">Pusat Rotasi Y (yp):</label>
+              <input type="number" id="pivotY" value="0">
+            </div>
+          </div>
+          <button id="rotateBtn" class="button-purple">Lakukan Rotasi</button>
+        </div>
+
+        <button id="resetBtn" class="button-red button-mt-auto">Reset Kanvas</button>
+      </div>
+
+      <div class="canvas-section">
+        <canvas id="myCanvas" width="500" height="500"></canvas>
+        <div id="messageBox" class="message-box"></div>
+      </div>
+
+      <div class="result-section">
+        <h2>Hasil Transformasi</h2>
+        <div id="coordinateResults">
+          <p>Belum ada transformasi.</p>
+        </div>
+        <button id="toggleCalcBtn" class="button-purple button-mt-4">Lihat Perhitungan</button>
+        <div id="calculationBox" class="calculation-box hidden"></div>
+      </div>
+
+      <div class="explanation-section">
+        <h2>Penjelasan Transformasi</h2>
+        <p><strong>Rotasi 2D</strong> memutar titik-titik segitiga terhadap pusat rotasi tertentu (default: (0,0)) sebesar sudut tertentu (θ) dalam derajat.</p>
+        <h3>Persamaan Rotasi:</h3>
+        <pre>
+x′ = xp + (x − xp) * cos(θ) − (y − yp) * sin(θ)
+y′ = yp + (x − xp) * sin(θ) + (y − yp) * cos(θ)
+        </pre>
+        <h3>Contoh Perhitungan:</h3>
+        <p>Misal titik A(10, 10), θ = 90°, pusat rotasi (0, 0):</p>
+        <pre>
+x′ = 0 + (10 − 0) * cos(90°) − (10 − 0) * sin(90°)
+   = 0 + 10 * 0 - 10 * 1 = -10
+y′ = 0 + (10 − 0) * sin(90°) + (10 − 0) * cos(90°)
+   = 0 + 10 * 1 + 10 * 0 = 10
+A′ = (−10, 10)
+        </pre>
+        <p>Titik A setelah rotasi 90° terhadap titik (0, 0) menjadi A′(−10, 10).</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

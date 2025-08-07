@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Penjualan Makanan Interaktif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <div class="dashboard-section">
+    <h2>Diagram Penjualan Produk</h2>
+    <div class="chart-container">
+      <canvas id="salesChart"></canvas>
+    </div>
+    <div class="legend"></div>
+  </div>
+  <h1>Dashboard Penjualan Kopi Interaktif</h1>
+
+  <div class="view-selector">
+    <button id="dailyView" class="active">Penjualan Harian</button>
+    <button id="weeklyView">Penjualan Mingguan</button>
+  </div>
+
+  <div class="dashboard-section">
+    <h2>Tren Penjualan (Harian/Mingguan)</h2>
+    <div class="chart-container-bar">
+      <canvas id="barChart"></canvas>
+    </div>
+    <div class="bar-legend"></div>
+  </div>
+
+  <div class="data-input">
+    <h2>Ubah Data Penjualan</h2>
+    <div id="input-fields"></div>
+    <hr />
+    <h3>Data Tren (Harian/Mingguan)</h3>
+    <div id="trend-input-fields"></div>
+    <button id="updateChart">Perbarui Dashboard</button>
+  </div>
+<div class="back-button-container">
+    <button id="backButton" onclick="history.back()">Kembali</button>
+  </div>
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>
